@@ -9,7 +9,7 @@ const monaSans = Mona_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "CodeFriend",
+  title: "MockMate",
   description: "An AI-powered platform for helping you prepare for interviews through mock interviews.",
 };
 
